@@ -1,0 +1,151 @@
+﻿order_id,total_qty,total_weight_gr,total_returned_qty,Total Diskon,product_categories,num_product_categories,Status Pesanan,Alasan Pembatalan,Opsi Pengiriman,Metode Pembayaran,Kota/Kabupaten,Provinsi,Ongkos Kirim Dibayar oleh Pembeli,Estimasi Potongan Biaya Pengiriman,Total Pembayaran,Perkiraan Ongkos Kirim,Waktu Pesanan Dibuat,source_file
+ORD_0012141,1,100,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,8020,10000,2025-03-07 16:54,MarchSales2025.xlsx
+ORD_0019838,1,8000,0,0,Other,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),SPayLater,KOTA TANGERANG,BANTEN,0,0,0,36000,2025-09-04 14:39,SeptemberSales2025.xlsx
+ORD_0013315,1,1700,0,0,Rak / Rak Serbaguna,1,Selesai,,JNE Reguler,Online Payment,KOTA TANGERANG,BANTEN,0,20000,68125,20000,2025-05-05 15:29,MaySales2025.xlsx
+ORD_0009279,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,0,9500,15926,9500,2024-07-29 05:43,JulySales2024.xlsx
+ORD_0002948,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA TANGERANG SELATAN,BANTEN,0,6500,20805,6500,2025-08-11 13:43,AugustSales2025.xlsx
+ORD_0006410,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA BOGOR,JAWA BARAT,0,9500,16600,9500,2025-02-24 05:58,FebruarySales2025.xlsx
+ORD_0000513,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KAB. BANDUNG,JAWA BARAT,0,10500,42410,10500,2025-04-04 19:39,AprilSales2025.xlsx
+ORD_0019948,2,1000,0,0,Celengan,1,Selesai,,JNE Reguler,SeaBank Bayar Instan,KOTA TANGERANG SELATAN,BANTEN,0,10000,30800,10000,2025-09-07 10:27,SeptemberSales2025.xlsx
+ORD_0010955,2,180,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,0,3500,9500,3500,2025-06-04 14:52,JuneSales2025.xlsx
+ORD_0003779,20,5000,0,0,Lunch Box / Rantang,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA DEPOK,JAWA BARAT,0,15000,262000,15000,2023-12-12 19:09,DecemberSales2023.xlsx
+ORD_0002660,1,100,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,6500,10900,6500,2025-08-03 00:30,AugustSales2025.xlsx
+ORD_0002120,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. BOGOR,JAWA BARAT,0,9500,18900,9500,2024-08-20 12:46,AugustSales2024.xlsx
+ORD_0013645,2,680,0,0,"Baskom / Mangkok Besar, Piring",2,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,0,0,0,10000,2025-05-18 12:48,MaySales2025.xlsx
+ORD_0013524,1,1200,0,0,Lunch Box / Rantang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,8000,49000,8000,2025-05-13 21:49,MaySales2025.xlsx
+ORD_0019205,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA DEPOK,JAWA BARAT,8000,0,27390,8000,2024-09-15 15:18,SeptemberSales2024.xlsx
+ORD_0000875,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BANDUNG,JAWA BARAT,0,10000,18680,10000,2025-04-15 10:17,AprilSales2025.xlsx
+ORD_0004318,1,6000,0,0,Keranjang,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA PUSAT,DKI JAKARTA,17000,0,40444,17000,,DecemberSales2024.xlsx
+ORD_0013355,2,2000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,10000,33900,10000,2025-05-07 04:48,MaySales2025.xlsx
+ORD_0012813,3,4500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,6000,10000,63700,16000,2024-05-12 12:01,MaySales2024.xlsx
+ORD_0009521,2,160,0,0,Aksesoris Pintu,1,Selesai,,JNE Reguler,Online Payment,KOTA TANGERANG,BANTEN,0,10000,12500,10000,,JulySales2025.xlsx
+ORD_0020173,1,100,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA TANGERANG SELATAN,BANTEN,0,3500,12000,3500,2025-09-12 12:38,SeptemberSales2025.xlsx
+ORD_0013636,2,160,0,0,Aksesoris Pintu,1,Selesai,,JNE Reguler,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,10653,10000,2025-05-18 00:28,MaySales2025.xlsx
+ORD_0014182,2,400,0,0,"Aksesoris Pintu, Other",2,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,9500,20500,9500,2024-11-05 23:52,NovemberSales2024.xlsx
+ORD_0004422,100,55000,0,0,Lunch Box / Rantang,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. BANDUNG,JAWA BARAT,0,82401,1181765,82401,,DecemberSales2024.xlsx
+ORD_0000149,2,2000,0,0,Celengan,1,Selesai,,Next Day-JNE YES,SeaBank Bayar Instan,KOTA BEKASI,JAWA BARAT,18000,0,50900,18000,2024-04-15 22:19,AprilSales2024.xlsx
+ORD_0009725,8,5920,0,0,"Aksesoris Pintu, Baskom / Mangkok Besar",2,Selesai,,JNE Reguler,Online Payment,KOTA TANGERANG SELATAN,BANTEN,0,10000,58900,10000,,JulySales2025.xlsx
+ORD_0007515,8,2600,0,0,"Aksesoris Pintu, Mangkok, Peralatan Kamar Mandi",3,Selesai,,Reguler (Cashless)-JNE Reguler,SPayLater,KOTA BOGOR,JAWA BARAT,0,10000,40000,10000,2025-01-12 11:24,JanuarySales2025.xlsx
+ORD_0013578,1,1700,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA DEPOK,JAWA BARAT,0,20000,7694,20000,2025-05-15 10:55,MaySales2025.xlsx
+ORD_0008824,1,300,0,0,Peralatan Kamar Mandi,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,0,9500,18680,9500,2024-07-17 12:35,JulySales2024.xlsx
+ORD_0008554,2,2000,0,0,Tempat Nasi,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BOGOR,JAWA BARAT,1000,15000,43640,16000,2024-07-10 14:22,JulySales2024.xlsx
+ORD_0011061,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,6500,17342,6500,2025-06-09 07:24,JuneSales2025.xlsx
+ORD_0002061,1,80,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,3000,5000,9670,8000,2024-08-18 20:49,AugustSales2024.xlsx
+ORD_0004567,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,8000,21210,8000,,DecemberSales2024.xlsx
+ORD_0011486,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,0,8000,16000,8000,2024-03-01 21:49,MarchSales2024.xlsx
+ORD_0014025,1,1700,0,0,Nampan / Tray,1,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BEKASI,JAWA BARAT,0,0,0,16000,2024-11-01 17:10,NovemberSales2024.xlsx
+ORD_0020707,60,30000,0,0,Lunch Box / Rantang,1,Selesai,,Hemat Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,78500,30000,879000,108500,2025-09-26 14:50,SeptemberSales2025.xlsx
+ORD_0005727,1,100,0,0,Saringan / Strainer,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA SELATAN,DKI JAKARTA,0,8000,16655,8000,2025-02-03 00:46,FebruarySales2025.xlsx
+ORD_0012086,1,2000,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,0,18000,82120,18000,2025-03-05 16:52,MarchSales2025.xlsx
+ORD_0015475,1,7000,0,0,Other,1,Selesai,,Instant-SPX Instant,SPayLater,KOTA TANGERANG,BANTEN,0,19000,100000,19000,2025-11-12 09:00,NovemberSales2025.xlsx
+ORD_0009718,2,2000,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,0,9000,20000,9000,,JulySales2025.xlsx
+ORD_0010275,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,9500,19000,9500,2024-06-05 02:49,JuneSales2024.xlsx
+ORD_0004510,1,500,0,0,Pot Tanaman / Bunga,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KAB. BEKASI,JAWA BARAT,0,9500,26512,9500,,DecemberSales2024.xlsx
+ORD_0008811,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA JAKARTA PUSAT,DKI JAKARTA,0,10000,21790,10000,2024-07-17 07:23,JulySales2024.xlsx
+ORD_0006490,3,4500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KAB. BOGOR,JAWA BARAT,0,14400,51400,14400,2025-02-26 13:50,FebruarySales2025.xlsx
+ORD_0003000,1,7000,0,0,Other,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),COD (Bayar di Tempat),KOTA TANGERANG,BANTEN,20000,20000,120000,40000,2025-08-13 06:52,AugustSales2025.xlsx
+ORD_0000999,1,500,0,0,Celengan,1,Selesai,,Next Day-JNE YES,Online Payment,KOTA JAKARTA UTARA,DKI JAKARTA,18000,0,35556,18000,2025-04-19 09:58,AprilSales2025.xlsx
+ORD_0004376,3,1230,0,0,"Mangkok Sambal / Saus, Perlengkapan Packing",2,Selesai,,JNE Reguler,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,0,12000,25826,12000,,DecemberSales2024.xlsx
+ORD_0015315,3,1500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,8500,50911,8500,2025-11-08 12:45,NovemberSales2025.xlsx
+ORD_0012130,1,5000,0,0,Tempat Nasi,1,Selesai,,Kargo-JNE Trucking (JTR),SeaBank Bayar Instan,KOTA BOGOR,JAWA BARAT,15000,0,41000,15000,2025-03-07 08:22,MarchSales2025.xlsx
+ORD_0007289,2,1000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA JAKARTA TIMUR,DKI JAKARTA,0,10000,36000,10000,2025-01-06 13:29,JanuarySales2025.xlsx
+ORD_0013847,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,18800,10000,2025-05-25 09:38,MaySales2025.xlsx
+ORD_0011213,4,400,0,0,Seal / Baut / Roof,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KAB. BEKASI,JAWA BARAT,0,6500,68500,6500,2025-06-17 10:28,JuneSales2025.xlsx
+ORD_0016299,2,1200,0,0,Baskom / Mangkok Besar,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. BOGOR,JAWA BARAT,0,10000,30098,10000,2024-10-04 06:20,OctoberSales2024.xlsx
+ORD_0007319,3,320,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. BEKASI,JAWA BARAT,0,9500,20000,9500,2025-01-06 23:55,JanuarySales2025.xlsx
+ORD_0000202,10,3000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. BOGOR,JAWA BARAT,0,15000,177000,15000,2024-04-17 18:01,AprilSales2024.xlsx
+ORD_0006684,8,10900,0,0,"Baskom / Mangkok Besar, Keranjang, Mangkok Sambal / Saus, Peralatan Makan, Plastik / Wadah Plastik",5,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA BEKASI,JAWA BARAT,16000,0,94850,16000,2024-01-06 19:50,JanuarySales2024.xlsx
+ORD_0003981,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,8000,0,24920,8000,2023-12-29 21:54,DecemberSales2023.xlsx
+ORD_0012302,1,12000,0,0,Seal / Baut / Roof,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KAB. TANGERANG,BANTEN,21000,50000,1310900,71000,2025-03-13 13:36,MarchSales2025.xlsx
+ORD_0002549,2,160,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BOGOR,JAWA BARAT,0,8000,11220,8000,2024-08-30 07:31,AugustSales2024.xlsx
+ORD_0011644,6,1200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA BEKASI,JAWA BARAT,0,8000,94600,8000,2024-03-10 18:26,MarchSales2024.xlsx
+ORD_0003389,1,500,0,0,Celengan,1,Selesai,,JNE Reguler,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,10000,14864,10000,2025-08-26 06:20,AugustSales2025.xlsx
+ORD_0004872,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,0,9500,17120,9500,,DecemberSales2024.xlsx
+ORD_0008115,2,160,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,20760,8000,2025-01-31 17:42,JanuarySales2025.xlsx
+ORD_0000187,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,0,9500,20031,9500,2024-04-17 12:55,AprilSales2024.xlsx
+ORD_0016587,1,1700,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,20000,36866,20000,2024-10-10 10:31,OctoberSales2024.xlsx
+ORD_0008996,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KAB. TANGERANG,BANTEN,0,9500,21800,9500,2024-07-22 13:58,JulySales2024.xlsx
+ORD_0006706,1,4000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),SeaBank Bayar Instan,KAB. BEKASI,JAWA BARAT,0,15000,337000,15000,2024-01-08 04:39,JanuarySales2024.xlsx
+ORD_0016836,2,6000,0,0,Baskom / Mangkok Besar,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. BEKASI,JAWA BARAT,17000,0,69086,17000,2024-10-16 11:08,OctoberSales2024.xlsx
+ORD_0005344,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,47592,8000,2024-02-09 19:52,FebruarySales2024.xlsx
+ORD_0013297,1,500,0,0,Celengan,1,Selesai,,Next Day-JNE YES,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,18000,0,40900,18000,2025-05-05 07:16,MaySales2025.xlsx
+ORD_0005005,2,800,0,0,"Mangkok Sambal / Saus, Saringan / Strainer",2,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,0,13000,32500,13000,,DecemberSales2024.xlsx
+ORD_0011709,6,12168,0,0,"Celengan, Keranjang, Peralatan Makan, Plastik / Wadah Plastik",4,Selesai,,Same Day-SPX Sameday,SPayLater,KAB. TANGERANG,BANTEN,22500,0,101697,22500,2024-03-14 13:19,MarchSales2024.xlsx
+ORD_0004379,1,25,0,0,Aksesoris ID Card,1,Selesai,,Reguler (Cashless)-JNE Reguler,Pembayaran dibebaskan,KAB. BEKASI,JAWA BARAT,0,9500,0,9500,,DecemberSales2024.xlsx
+ORD_0015006,1,300,0,0,Pisau / Alat Potong,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,9500,59500,9500,2024-11-30 10:43,NovemberSales2024.xlsx
+ORD_0007654,2,1000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TANGERANG SELATAN,BANTEN,0,8000,39812,8000,2025-01-16 16:55,JanuarySales2025.xlsx
+ORD_0019385,4,160,0,0,Peralatan Makan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,0,10000,23436,10000,2024-09-21 11:55,SeptemberSales2024.xlsx
+ORD_0019962,2,10000,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-JNE Trucking (JTR),Online Payment,KAB. TANGERANG,BANTEN,0,23500,204772,23500,2025-09-07 19:37,SeptemberSales2025.xlsx
+ORD_0006288,3,1200,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,0,13000,21400,13000,2025-02-19 06:57,FebruarySales2025.xlsx
+ORD_0011054,1,100,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-SPX Standard,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,6500,11400,6500,2025-06-08 17:41,JuneSales2025.xlsx
+ORD_0019555,24,40800,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA BANDUNG,JAWA BARAT,18801,100000,1034561,118801,2024-09-26 14:58,SeptemberSales2024.xlsx
+ORD_0001774,3,2400,0,0,"Celengan, Keranjang, Other",3,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,10000,30200,10000,2024-08-11 06:51,AugustSales2024.xlsx
+ORD_0010035,2,280,0,0,Piring,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,0,3500,32000,3500,,JulySales2025.xlsx
+ORD_0020606,1,100,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,3500,11401,3500,2025-09-23 23:42,SeptemberSales2025.xlsx
+ORD_0014638,50,37500,0,0,Lunch Box / Rantang,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. BANDUNG,JAWA BARAT,20401,20000,645885,40401,2024-11-19 16:38,NovemberSales2024.xlsx
+ORD_0015619,2,200,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,0,6500,17900,6500,2025-11-16 17:41,NovemberSales2025.xlsx
+ORD_0016377,3,2700,0,0,"Celengan, Peralatan Kamar Mandi",2,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA TANGERANG,BANTEN,0,8000,40000,8000,2024-10-06 09:35,OctoberSales2024.xlsx
+ORD_0004802,2,200,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA TIMUR,DKI JAKARTA,0,10000,10000,10000,,DecemberSales2024.xlsx
+ORD_0014682,1,400,0,0,Botol / Gelas / Mug,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,0,8000,9320,8000,2024-11-21 15:42,NovemberSales2024.xlsx
+ORD_0015668,1,80,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA CIMAHI,JAWA BARAT,0,3500,7488,3500,2025-11-17 21:19,NovemberSales2025.xlsx
+ORD_0013498,1,750,0,0,Teko / Jug,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,0,0,8000,2025-05-12 22:27,MaySales2025.xlsx
+ORD_0002274,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Kartu Kredit/Debit,KOTA TANGERANG,BANTEN,0,9500,21000,9500,2024-08-24 09:16,AugustSales2024.xlsx
+ORD_0009060,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,0,9500,21800,9500,2024-07-24 08:41,JulySales2024.xlsx
+ORD_0007292,1,3000,0,0,Other,1,Selesai,,Reguler (Cashless)-JNE Reguler,Kartu Kredit/Debit,KOTA BANDUNG,JAWA BARAT,0,23400,40360,23400,2025-01-06 14:25,JanuarySales2025.xlsx
+ORD_0013580,1,1700,0,0,Nampan / Tray,1,Selesai,,Reguler (Cashless)-JNE Reguler,SeaBank Bayar Instan,KOTA DEPOK,JAWA BARAT,0,20000,10000,20000,2025-05-15 10:57,MaySales2025.xlsx
+ORD_0003907,12,16640,0,0,"Celengan, Peralatan Makan",2,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. BANDUNG,JAWA BARAT,0,18000,169100,18000,2023-12-22 23:46,DecemberSales2023.xlsx
+ORD_0006352,40,14000,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,33000,0,289800,33000,2025-02-21 10:01,FebruarySales2025.xlsx
+ORD_0006127,1,100,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG BARAT,JAWA BARAT,0,9000,10880,9000,2025-02-13 20:39,FebruarySales2025.xlsx
+ORD_0004217,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,8000,20306,8000,,DecemberSales2024.xlsx
+ORD_0020230,1,100,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,0,6500,10400,6500,2025-09-14 11:27,SeptemberSales2025.xlsx
+ORD_0014786,6,6300,0,0,"Baskom / Mangkok Besar, Botol / Gelas / Mug, Other",3,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. BANDUNG BARAT,JAWA BARAT,0,17000,56989,17000,2024-11-25 04:54,NovemberSales2024.xlsx
+ORD_0015790,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA UTARA,DKI JAKARTA,0,3500,17499,3500,2025-11-20 18:22,NovemberSales2025.xlsx
+ORD_0019298,1,80,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,0,9500,6720,9500,2024-09-18 14:45,SeptemberSales2024.xlsx
+ORD_0017116,3,240,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,8000,0,24920,8000,2024-10-23 14:16,OctoberSales2024.xlsx
+ORD_0010755,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BOGOR,JAWA BARAT,8000,0,27520,8000,2024-06-23 18:36,JuneSales2024.xlsx
+ORD_0003391,5,7500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA DEPOK,JAWA BARAT,0,21999,102250,21999,2025-08-26 09:05,AugustSales2025.xlsx
+ORD_0020605,2,400,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA PUSAT,DKI JAKARTA,0,3500,33000,3500,2025-09-23 22:14,SeptemberSales2025.xlsx
+ORD_0010222,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,21800,10000,2024-06-02 00:31,JuneSales2024.xlsx
+ORD_0015182,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA TANGERANG,BANTEN,0,6500,15420,6500,2025-11-04 14:23,NovemberSales2025.xlsx
+ORD_0017867,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA JAKARTA SELATAN,DKI JAKARTA,0,3500,15500,3500,2025-10-12 16:01,OctoberSales2025.xlsx
+ORD_0012188,1,100,0,0,Aksesoris Pintu,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KAB. BANDUNG BARAT,JAWA BARAT,0,9000,11400,9000,2025-03-09 09:48,MarchSales2025.xlsx
+ORD_0011120,3,5100,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-SPX Hemat,Kartu Kredit/Debit,KAB. BEKASI,JAWA BARAT,2001,20000,31001,22001,2025-06-12 14:59,JuneSales2025.xlsx
+ORD_0012575,1,3000,0,0,Other,1,Selesai,,Kargo-JNE Trucking (JTR),Indomaret/i.Saku,KAB. BOGOR,JAWA BARAT,15000,0,76500,15000,2024-05-01 15:40,MaySales2024.xlsx
+ORD_0007276,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,Online Payment,KOTA BEKASI,JAWA BARAT,0,9500,21800,9500,2025-01-06 08:13,JanuarySales2025.xlsx
+ORD_0009105,1,80,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA TANGERANG SELATAN,BANTEN,0,9500,5278,9500,2024-07-25 07:34,JulySales2024.xlsx
+ORD_0003680,4,1950,0,0,"Mangkok Sambal / Saus, Other, Plastik / Wadah Plastik",3,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA JAKARTA BARAT,DKI JAKARTA,8000,0,52000,8000,2023-12-08 20:36,DecemberSales2023.xlsx
+ORD_0004238,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA DEPOK,JAWA BARAT,0,9500,20814,9500,,DecemberSales2024.xlsx
+ORD_0006525,4,20000,0,0,Tempat Nasi,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),SPayLater,KAB. TANGERANG,BANTEN,5000,20000,105030,25000,2025-02-27 16:55,FebruarySales2025.xlsx
+ORD_0010959,1,500,0,0,Celengan,1,Selesai,,Reguler (Cashless)-JNE Reguler,SPayLater,KAB. BANDUNG,JAWA BARAT,0,6500,18900,6500,2025-06-04 18:38,JuneSales2025.xlsx
+ORD_0003771,16,3200,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KAB. TANGERANG,BANTEN,15000,0,117360,15000,2023-12-12 13:48,DecemberSales2023.xlsx
+ORD_0003280,1,400,0,0,Keranjang,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KOTA TANGERANG SELATAN,BANTEN,0,3500,14000,3500,2025-08-22 23:36,AugustSales2025.xlsx
+ORD_0010633,1,200,0,0,Saringan / Strainer,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. TANGERANG,BANTEN,0,9500,2618,9500,2024-06-18 09:46,JuneSales2024.xlsx
+ORD_0017453,2,400,0,0,"Aksesoris Pintu, Seal / Baut / Roof",2,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,0,3500,30000,3500,2025-10-02 11:52,OctoberSales2025.xlsx
+ORD_0018489,1,200,0,0,Mangkok Sambal / Saus,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. TANGERANG,BANTEN,0,3500,16999,3500,2025-10-29 12:25,OctoberSales2025.xlsx
+ORD_0019299,51,20020,0,0,"Keranjang, Perlengkapan Packing",2,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,5000,20000,319770,25000,2024-09-18 14:47,SeptemberSales2024.xlsx
+ORD_0018196,2,1000,0,0,Celengan,1,Selesai,,Reguler (Cashless)-SPX Standard,COD (Bayar di Tempat),KOTA JAKARTA TIMUR,DKI JAKARTA,0,6500,23800,6500,2025-10-21 21:47,OctoberSales2025.xlsx
+ORD_0017135,2,2600,0,0,"Aksesoris Pintu, Sapu / Pembersih Lantai",2,Selesai,,Reguler (Cashless)-JNE Reguler,Kartu Kredit/Debit,KOTA DEPOK,JAWA BARAT,0,10000,19745,10000,2024-10-24 06:57,OctoberSales2024.xlsx
+ORD_0019726,2,2000,0,0,Nampan / Tray,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA DEPOK,JAWA BARAT,0,0,0,8500,2025-09-01 10:39,SeptemberSales2025.xlsx
+ORD_0012257,20,7000,0,0,Nampan / Tray,1,Selesai,,Kargo-JNE Trucking (JTR),Online Payment,KOTA JAKARTA TIMUR,DKI JAKARTA,0,19000,132000,19000,2025-03-12 04:08,MarchSales2025.xlsx
+ORD_0005838,1,100,0,0,Aksesoris Pintu,1,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,0,0,0,10000,2025-02-05 13:35,FebruarySales2025.xlsx
+ORD_0020657,1,3000,0,0,Nampan / Tray,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,0,13500,21900,13500,2025-09-25 12:45,SeptemberSales2025.xlsx
+ORD_0005000,1,400,0,0,Keranjang,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KAB. BOGOR,JAWA BARAT,0,9500,10226,9500,,DecemberSales2024.xlsx
+ORD_0019146,3,600,0,0,Mangkok Sambal / Saus,1,Selesai,,Reguler (Cashless)-JNE Reguler,Saldo ShopeePay,KOTA JAKARTA UTARA,DKI JAKARTA,0,10000,48500,10000,2024-09-13 13:14,SeptemberSales2024.xlsx
+ORD_0001471,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,COD (Bayar di Tempat),KAB. BANDUNG,JAWA BARAT,10500,0,29496,10500,2024-08-04 16:13,AugustSales2024.xlsx
+ORD_0004604,10,2000,0,0,Mangkok Sambal / Saus,1,Selesai,,Next Day-JNE YES,Online Payment,KAB. BOGOR,JAWA BARAT,36000,0,193000,36000,,DecemberSales2024.xlsx
+ORD_0003256,2,600,0,0,Other,1,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,Online Payment,KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,28500,2025-08-22 11:16,AugustSales2025.xlsx
+ORD_0003692,1,500,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Saldo ShopeePay,KOTA BANDUNG,JAWA BARAT,12000,0,32800,12000,2023-12-09 13:29,DecemberSales2023.xlsx
+ORD_0012336,2,260,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,SPayLater,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,15019,10000,2025-03-15 10:23,MarchSales2025.xlsx
+ORD_0001898,5,9750,0,0,"Lunch Box / Rantang, Toples / Sealware",2,Selesai,,Reguler (Cashless)-JNE Reguler,SPayLater,KAB. BOGOR,JAWA BARAT,0,20000,61912,20000,2024-08-14 07:48,AugustSales2024.xlsx
+ORD_0008290,51,20020,0,0,"Keranjang, Perlengkapan Packing",2,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KAB. BEKASI,JAWA BARAT,5000,20000,303458,25000,2024-07-05 14:50,JulySales2024.xlsx
+ORD_0002155,1,2000,0,0,Other,1,Selesai,,Reguler (Cashless)-JNE Reguler,SPayLater,KOTA DEPOK,JAWA BARAT,0,20000,186984,20000,2024-08-21 08:42,AugustSales2024.xlsx
+ORD_0020524,2,160,0,0,Aksesoris Pintu,1,Selesai,,Reguler (Cashless)-JNE Reguler,Online Payment,KOTA TANGERANG SELATAN,BANTEN,0,6500,15500,6500,2025-09-21 13:49,SeptemberSales2025.xlsx
+ORD_0003303,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA DEPOK,JAWA BARAT,0,3500,39500,3500,2025-08-23 20:33,AugustSales2025.xlsx
+ORD_0003721,2,8000,0,0,Seal / Baut / Roof,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA BEKASI,JAWA BARAT,1000,20000,674000,21000,2023-12-11 12:36,DecemberSales2023.xlsx
+ORD_0009454,3,840,0,0,"Aksesoris Pintu, Plastik / Wadah Plastik",2,Selesai,,JNE Reguler,Saldo ShopeePay,KOTA JAKARTA BARAT,DKI JAKARTA,0,10000,17900,10000,,JulySales2025.xlsx
+ORD_0005294,3,3900,0,0,"Celengan, Keranjang",2,Selesai,,Hemat Kargo-SPX Hemat,SPayLater,KOTA JAKARTA TIMUR,DKI JAKARTA,8000,0,51197,8000,2024-02-04 07:52,FebruarySales2024.xlsx
+ORD_0017117,2,2000,0,0,Celengan,1,Selesai,,Hemat Kargo-SPX Hemat,Online Payment,KOTA DEPOK,JAWA BARAT,0,8000,36000,8000,2024-10-23 14:21,OctoberSales2024.xlsx
+ORD_0000830,1,1000,0,0,Teko / Jug,1,Batal,Dibatalkan oleh Penjual. Alasan: Produk habis,JNE Reguler,Saldo ShopeePay,KOTA JAKARTA SELATAN,DKI JAKARTA,0,0,0,10000,2025-04-14 09:34,AprilSales2025.xlsx
+ORD_0013819,2,800,0,0,Nampan / Tray,1,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),Saldo ShopeePay,KOTA TANGERANG,BANTEN,7000,11000,19300,18000,2025-05-24 12:39,MaySales2025.xlsx
+ORD_0007466,3,5100,0,0,Nampan / Tray,1,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Kargo-JNE Trucking (JTR),Online Payment,KOTA BOGOR,JAWA BARAT,0,0,0,15000,2025-01-10 17:34,JanuarySales2025.xlsx
+ORD_0018752,10,30000,0,0,Baskom / Mangkok Besar,1,Selesai,,Kargo-JNE Trucking (JTR),Saldo ShopeePay,KOTA BOGOR,JAWA BARAT,45000,20000,881200,65000,2024-09-04 01:53,SeptemberSales2024.xlsx
